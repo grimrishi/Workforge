@@ -1,0 +1,6 @@
+{
+  "name": "WorkForge AI SaaS Platform",
+  "description": "Production-grade enterprise AI workspace featuring chat, automated workflow orchestration, prompt management, and deep usage analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
